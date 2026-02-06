@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "task_mobileperpus",
+    "name": "e-Perpus Modern",
     "slug": "task_mobileperpus",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -42,7 +42,7 @@
     ],
     "experiments": {
       "typedRoutes": true,
-      "reactCompiler": true
+      "reactCompiler": false
     }
   }
 }

@@ -1,0 +1,24 @@
+[
+  {
+    "id": 3,
+    "name": "Admin User",
+    "email": "admin@perpustakaan.com",
+    "password": "admin123",
+    "role": "umum",
+    "phone": "081234567892",
+    "address": "Jl. Admin No. 1"
+  },
+  {
+    "id": 4,
+    "name": "Petugas Perpustakaan",
+    "email": "petugas@perpustakaan.com",
+    "password": "petugas123",
+    "role": "petugas",
+    "phone": "081234567893",
+    "address": "Jl. Petugas No. 1"
+  }
+]
+
+
+
+

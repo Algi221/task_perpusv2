@@ -1,50 +1,50 @@
-# Welcome to your Expo app 👋
+# 📚 Perpustakaan Mobile (Library App)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplikasi manajemen perpustakaan modern yang dibangun dengan React Native Expo. Aplikasi ini memiliki desain premium dengan fitur yang lengkap untuk Siswa maupun Petugas.
 
-## Get started
+## ✨ Fitur Utama
 
-1. Install dependencies
+- **Desain Premium**: Tampilan modern menggunakan efek blur, gradasi warna, dan animasi halus.
+- **Sistem Role**: Bisa login sebagai Siswa, Umum, atau Petugas dengan hak akses berbeda.
+- **Katalog Buku**: Fitur cari buku, filter kategori, dan rekomendasi buku pintar.
+- **Manajemen Peminjaman**: User bisa pinjam buku, pilih tanggal balik, dan cek status pinjaman.
+- **Panel Petugas**: Fitur khusus petugas untuk tambah/edit/hapus buku dan approve peminjaman.
+- **Mode Gelap/Terang**: Mendukung tema Dark Mode dan Light Mode yang nyaman di mata.
+- **Multi Bahasa**: Tersedia pilihan Bahasa Indonesia dan Bahasa Inggris.
 
+## 🛠️ Teknologi yang Digunakan
+
+Aplikasi ini dibangun menggunakan tools berikut:
+
+- **Expo (React Native)**: Framework utama untuk membuat aplikasi mobile.
+- **NativeWind**: Untuk styling atau desain tampilan menggunakan Tailwind CSS.
+- **React Native Paper**: Library komponen UI untuk tombol, input, dan element lainnya.
+- **Lucide React Native**: Library ikon yang modern dan bersih.
+- **Expo Router**: Untuk sistem navigasi antar halaman (pindah screen).
+- **Async Storage**: Untuk menyimpan data user dan data pinjaman secara lokal di HP.
+- **React Native Reanimated**: Untuk menangani animasi agar aplikasi terasa lebih hidup.
+- **Expo Blur & Linear Gradient**: Untuk efek kaca (transparan) dan warna gradasi.
+
+## 📁 Struktur Folder
+
+- **app/**: Berisi semua halaman aplikasi (Routing).
+- **components/**: Berisi komponen kecil yang bisa dipakai berulang kali.
+- **contexts/**: Tempat pengaturan tema (Dark/Light) dan bahasa (Indo/English).
+- **data/**: Berisi file JSON untuk data buku dan user awal.
+- **utils/**: Berisi fungsi bantuan untuk urusan storage dan logika data.
+
+## 🚀 Cara Menjalankan
+
+1. Instal semua library yang dibutuhkan:
    ```bash
    npm install
    ```
-
-2. Start the app
-
+2. Jalankan server development:
    ```bash
    npx expo start
    ```
+3. Scan QR Code yang muncul menggunakan aplikasi **Expo Go** di HP kamu.
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Dibuat dengan ❤️ untuk sistem manajemen perpustakaan yang lebih canggih.
